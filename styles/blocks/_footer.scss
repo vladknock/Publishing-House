@@ -1,0 +1,30 @@
+.footer {
+    --focusBorderColor: var(--color-light-alt1);
+
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-dark-alt);
+    padding: 30px 40px;
+    color: var(--color-light-alt1);
+    margin-top: 225px;
+
+    h2 {
+        text-transform: uppercase;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        row-gap: 55px;
+    }
+
+    &__navigation,
+    &__documentation {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 35px;
+        text-align: center;
+        margin-top: 37px;
+    }
+}

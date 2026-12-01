@@ -1,0 +1,73 @@
+.bestsellers {
+    --decorVisibility: hidden;
+
+    display: flex;
+    justify-content: space-between;
+    column-gap: 18px;
+    counter-reset: top-number;
+
+    &__part-1,
+    &__part-2 {
+        flex: 0 0 25%;
+        border: var(--border);
+        list-style: none;
+        height: fit-content;
+    }
+
+    &__part-1 > :not(:last-child),
+    &__part-2 > :not(:last-child) {
+        border-bottom: var(--border);
+    }
+
+    &__part-1 {
+        li:nth-child(-n + 3) {
+            --decorVisibility: visible;
+        }
+    }
+
+    &__item {
+        counter-increment: top-number;
+    }
+
+    &__content {
+        @include flex-center;
+        
+        flex: 0 0 48%;
+        background-image: url(/assets/images/texture.jpg);
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding-block: 30px;
+
+        &-wrapper {
+            display: flex;
+            flex-direction: column;
+            flex: 0 0 50%;
+            row-gap: 65px;
+        }
+    }
+
+    &__book-cover {
+        position: relative;
+
+        &-image {
+            position: relative;
+            z-index: 2;
+        }
+
+        &::after {
+            position: absolute;
+            content: '';
+            top: 17px;
+            left: -17px;
+            width: 100%;
+            height: 100%;
+            background-color: var(--color-light-alt2);
+            z-index: 0;
+        }
+    }
+
+    &__btn {
+        height: var(--button-height-large);
+    }
+}

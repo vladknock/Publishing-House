@@ -1,0 +1,33 @@
+.input {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 450px;
+    height: var(--input-height);
+    border: var(--border);
+    background-color: var(--color-light-alt2);
+
+    &__icon {
+        @include flex-center(true);
+        @include reset-button;
+
+        width: 48px;
+        height: 48px;
+        border-right: var(--border);
+        z-index: 2;
+        background-color: transparent;
+    }
+
+    &__field {
+        border: none;
+        width: 100%;
+        height: 100%;
+        padding-left: 14px;
+        background-color: var(--color-light-alt2);
+
+        &::placeholder {
+            color: var(--color-gray);
+            font-size: 14px;
+        }
+    }
+}

@@ -1,0 +1,21 @@
+.header {
+    background-color: var(--color-light-alt1);
+    padding-inline: 15px;
+    height: 105px;
+    box-shadow: var(--box-shadow);
+
+    &__logo {
+        width: 11%;
+        min-width: 150px;
+        max-width: 200px;
+    }
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        column-gap: 15px;
+        height: 100%;
+        column-gap: 40px;
+    }
+}

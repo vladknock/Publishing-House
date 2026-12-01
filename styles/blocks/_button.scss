@@ -1,0 +1,55 @@
+.button {
+    --btnPseudoElementHoverOffset: 5px;
+    --btnPseudoElementActiveOffset: 3px;
+    @include flex-center(true);
+
+    position: relative;
+    border: var(--border);
+    background-color: var(--color-accent);
+    height: var(--button-height-small);
+    padding-inline: 25px;
+    font-family: 'EB Garamond';
+    line-height: inherit;
+    letter-spacing: inherit;
+    text-transform: uppercase;
+    user-select: none;
+
+    &::after {
+        position: absolute;
+        content: '';
+        top: 5px;
+        left: var(--btnPseudoElementHoverOffset);
+        width: 100%;
+        height: 100%;
+        background-color: inherit;
+        border: inherit;
+        z-index: -1;
+        display: none;
+    }
+
+    &:active {
+        &::after {
+            top: 3px;
+            left: var(--btnPseudoElementActiveOffset);
+        }
+    }
+
+    @include hover {
+        &::after {
+            display: block;
+        }
+    }
+
+    &--tab {
+        box-shadow: var(--box-shadow);
+        color: inherit;
+
+        &:not(.active) {
+            @extend %not-active;
+        }
+
+        &::after {
+            content: none;
+        }
+    }
+}

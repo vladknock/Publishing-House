@@ -1,0 +1,18 @@
+.books-by-authors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 435px));
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    &__show-more {
+        @include flex-center;
+
+        grid-column: -1 / 1;
+        margin-top: 35px;
+    }
+
+    &__show-more-link {
+        width: fit-content;
+    }
+}

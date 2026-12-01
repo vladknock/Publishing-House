@@ -1,0 +1,19 @@
+.book-slider {
+    @extend %scroll-x;
+
+    
+    width: 100%;
+    padding-inline: 15px;
+    scrollbar-width: none;
+
+    &__slider {
+        display: flex;
+        column-gap: 3%;
+        padding-inline: 20px;
+        transition: transform var(--transition-duration-slider) ease-in-out;
+
+        &.hidden {
+            display: none;
+        }
+    }
+}

@@ -1,0 +1,30 @@
+.form {
+    @include flex-center;
+
+    flex-direction: column;
+    row-gap: 45px;
+    width: 80%;
+    max-width: 1210px;
+    border: var(--border);
+    padding: 40px;
+    text-align: center;
+
+    &__header {
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+        color: var(--color-gray);
+    }
+
+    &__title {
+        text-transform: uppercase;
+        color: var(--color-dark);
+    }
+
+    &__body {
+        @include flex-center;
+
+        column-gap: 35px;
+        width: 100%;
+    }
+}

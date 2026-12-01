@@ -1,0 +1,47 @@
+.card-general {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    flex: 0 0 50%;
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        column-gap: 25px;
+    }
+
+    &__title {
+        text-transform: uppercase;
+    }
+
+    &__genre {
+        flex: 0 0 40%;
+    }
+
+    &__author {
+        @include fluid-text(18, 16);
+        color: var(--color-gray);
+    }
+
+    &__secondary-info {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(100px, 150px));
+        justify-content: space-between;
+        row-gap: 6px;
+    }
+
+    [class*="info-"] {
+        color: var(--color-dark);
+
+        small {
+            color: var(--color-gray);
+        }
+    }
+
+    &__purchase-book {
+        display: flex;
+        align-items: center;
+        column-gap: 25px;
+    }
+}

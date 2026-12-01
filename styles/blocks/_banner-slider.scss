@@ -1,0 +1,31 @@
+.banner-slider {
+    --bannerSliderSlideGap: 20%;
+
+    @extend %scroll-x;
+
+    position: relative;
+    padding-block: 50px;
+    scrollbar-width: none;
+
+    @include desktop {
+        --bannerSliderSlideGap: 9%;
+    }
+
+    &__slider {
+        display: flex;
+        column-gap: var(--bannerSliderSlideGap);
+        padding-inline: 20%;
+        transition: transform var(--transition-duration-slider) ease-in-out;
+    }
+
+    &__slide {
+        position: relative;
+        flex: 0 0 100%;
+        max-width: 1000px;
+        scroll-snap-type: start;
+    }
+
+    &__cta-btn {
+        position: absolute;
+    }
+}

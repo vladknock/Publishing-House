@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Издательский дом "YOUR BOOK"</title>
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo logo">
+          <img src="assets/icons/logo.svg" alt="YOUR BOOK Logo" class="logo__image" width="210" height="97" loading="lazy" />
+        </a>
+        <nav class="header__menu nav-menu">
+          <ul class="nav-menu__list">
+            <li class="nav-menu__item">
+              <a href="" class="nav-menu__link">Главная</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#about-us" class="nav-menu__link">О нас</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#newish" class="nav-menu__link">Новинки</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#catalog" class="nav-menu__link">Каталог</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#bestsellers" class="nav-menu__link">Бестселлеры</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#books-by-authors" class="nav-menu__link">Книги по авторам</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__input input">
+          <button type="button" class="input__icon">
+            <svg width="25px" height="25px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0" />
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+              <g id="SVGRepo_iconCarrier">
+                <path
+                  d="M20 20L15.8033 15.8033M18 10.5C18 6.35786 14.6421 3 10.5 3C6.35786 3 3 6.35786 3 10.5C3 14.6421 6.35786 18 10.5 18C14.6421 18 18 14.6421 18 10.5Z"
+                  stroke="currentColor"
+                  stroke-width="1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </g>
+            </svg>
+          </button>
+          <input type="text" class="input__field" id="search" name="search" placeholder="Введите название вашей книги" />
+        </div>
+      </div>
+    </header>
+
+    <main class="general-content">
+      <div class="container">
+        <section class="section">
+          <header class="section__header">
+            <h1 class="section__title">Интересные предложения</h1>
+          </header>
+          <div class="section__body section__body--relative">
+            <hr />
+            <div class="section__banner-slider banner-slider">
+              <ul
+                class="banner-slider__slider"
+                data-slider-js
+                data-banner-slider
+                data-slider-curr-position="0"
+                data-slider-scroll="70"
+                data-slider-max-scroll="210">
+                <li class="banner-slider__slide">
+                  <img
+                    src="assets/images/Banner-1.webp"
+                    alt="Banner 1"
+                    class="banner-slide__banner"
+                    loading="lazy"
+                    width="1000"
+                    height="518" />
+                  <a class="banner-slider__cta-btn cta-btn cta-btn--red" href="!">Перейти к книге</a>
+                </li>
+                <li class="banner-slider__slide">
+                  <img
+                    src="assets/images/Banner-2.webp"
+                    alt="Banner 2"
+                    class="banner-slide__banner"
+                    loading="lazy"
+                    width="1000"
+                    height="518" />
+                  <a class="banner-slider__cta-btn cta-btn cta-btn--purple" href="!">Перейти к книге</a>
+                </li>
+                <li class="banner-slider__slide">
+                  <img
+                    src="assets/images/Banner-3.webp"
+                    alt="Banner 3"
+                    class="banner-slide__banner"
+                    loading="lazy"
+                    width="1000"
+                    height="518" />
+                  <a class="banner-slider__cta-btn cta-btn cta-btn--green" href="!">Перейти к книге</a>
+                </li>
+                <li class="banner-slider__slide">
+                  <img
+                    src="assets/images/Banner-4.webp"
+                    alt="Banner 4"
+                    class="banner-slide__banner"
+                    loading="lazy"
+                    width="1000"
+                    height="518" />
+                  <a class="banner-slider__cta-btn cta-btn cta-btn--white" href="!">Перейти к книге</a>
+                </li>
+              </ul>
+            </div>
+            <hr />
+          </div>
+        </section>
+
+        <section class="section" id="about-us">
+          <header class="section__header">
+            <h2 class="section__title title">О нас</h2>
+          </header>
+          <div class="section__body">
+            <div class="section__about-us about-us">
+              <ol class="about-us__timeline timeline">
+                <li class="about-us__timestep timestep">
+                  <div class="timestep__content">
+                    <h3 class="timestep__title">Пролог</h3>
+                    <div class="timestep__description">
+                      <p>Основание компании, занимающейся выпуском своих малоизвестных независимых книг.</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="about-us__timestep timestep">
+                  <div class="timestep__content">
+                    <h3 class="timestep__title">Кульминация</h3>
+                    <div class="timestep__description">
+                      <p>
+                        Приход больших инвестиций от крупных редакционных игроков российского рынка и СНГ и становление огромной библиотекой
+                        и магазином книжных изданий.
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li class="about-us__timestep timestep">
+                  <div class="timestep__content">
+                    <h3 class="timestep__title">Еще не эпилог...</h3>
+                    <div class="timestep__description">
+                      <p>
+                        Продолжаем радовать своих читателей, а также планируем развивать свою сеть на западный и азиатский рынки (в
+                        процессе).
+                      </p>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="newish">
+          <header class="section__header">
+            <h2 class="section__title title">Свежий выпуск</h2>
+          </header>
+
+          <div class="section__body">
+            <div class="section__newish newish">
+              <div class="newish__pagination pagination">
+                <button type="button" class="pagination__arrow-left" disabled data-arrow-btn="back">
+                  <svg width="38px" height="38px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="none">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        d="M10.7672 7.5431C11.0672 7.25744 11.0788 6.78271 10.7931 6.48276C10.5074 6.18281 10.0327 6.17123 9.73276 6.4569L10.7672 7.5431ZM4.48276 11.4569C4.18281 11.7426 4.17123 12.2173 4.4569 12.5172C4.74256 12.8172 5.21729 12.8288 5.51724 12.5431L4.48276 11.4569ZM5.51724 11.4569C5.21729 11.1712 4.74256 11.1828 4.4569 11.4828C4.17123 11.7827 4.18281 12.2574 4.48276 12.5431L5.51724 11.4569ZM9.73276 17.5431C10.0327 17.8288 10.5074 17.8172 10.7931 17.5172C11.0788 17.2173 11.0672 16.7426 10.7672 16.4569L9.73276 17.5431ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM9.73276 6.4569L4.48276 11.4569L5.51724 12.5431L10.7672 7.5431L9.73276 6.4569ZM4.48276 12.5431L9.73276 17.5431L10.7672 16.4569L5.51724 11.4569L4.48276 12.5431ZM5 12.75H19V11.25H5V12.75Z"
+                        fill="#292929" />
+                    </g>
+                  </svg>
+                </button>
+                <button type="button" class="pagination__arrow-right" data-arrow-btn="forward">
+                  <svg width="38px" height="38px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        d="M13.2328 16.4569C12.9328 16.7426 12.9212 17.2173 13.2069 17.5172C13.4926 17.8172 13.9673 17.8288 14.2672 17.5431L13.2328 16.4569ZM19.5172 12.5431C19.8172 12.2574 19.8288 11.7827 19.5431 11.4828C19.2574 11.1828 18.7827 11.1712 18.4828 11.4569L19.5172 12.5431ZM18.4828 12.5431C18.7827 12.8288 19.2574 12.8172 19.5431 12.5172C19.8288 12.2173 19.8172 11.7426 19.5172 11.4569L18.4828 12.5431ZM14.2672 6.4569C13.9673 6.17123 13.4926 6.18281 13.2069 6.48276C12.9212 6.78271 12.9328 7.25744 13.2328 7.5431L14.2672 6.4569ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM14.2672 17.5431L19.5172 12.5431L18.4828 11.4569L13.2328 16.4569L14.2672 17.5431ZM19.5172 11.4569L14.2672 6.4569L13.2328 7.5431L18.4828 12.5431L19.5172 11.4569ZM19 11.25L5 11.25V12.75L19 12.75V11.25Z"
+                        fill="#292929" />
+                    </g>
+                  </svg>
+                </button>
+              </div>
+              <div class="newish__content">
+                <div class="newish__book-slider book-slider">
+                  <div
+                    class="book-slider__slider"
+                    data-slider-js
+                    data-book-library="newish"
+                    data-slider-curr-position="0"
+                    data-slider-scroll="50"
+                    data-slider-max-scroll="90"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="catalog">
+          <header class="section__header">
+            <h2 class="section__title title">Предпросмотр каталога</h2>
+          </header>
+
+          <div class="section__body">
+            <div class="section__catalog-preview catalog-preview">
+              <div class="catalog-preview__tab-container">
+                <button type="button" class="catalog-preview__tab button button--tab active" aria-selected="true" data-tab="by-genre">
+                  По жанру
+                </button>
+                <button type="button" class="catalog-preview__tab button button--tab" aria-selected="false" data-tab="by-period">
+                  По периоду публикации
+                </button>
+              </div>
+              <div class="catalog-preview__content">
+                <div class="catalog-preview__wrapper hidden-x">
+                  <div class="catalog-preview__book-slider book-slider">
+                    <div
+                      class="book-slider__slider"
+                      data-slider-js
+                      data-book-library="catalog-preview-by-genre"
+                      data-slider-curr-position="0"
+                      data-slider-scroll="39"
+                      data-slider-max-scroll="144"
+                      aria-hidden="false"></div>
+                    <div
+                      class="book-slider__slider hidden"
+                      data-slider-js
+                      data-book-library="catalog-preview-by-period"
+                      data-slider-curr-position="0"
+                      data-slider-scroll="25"
+                      data-slider-max-scroll="75"
+                      aria-hidden="true"></div>
+                  </div>
+                </div>
+                <div class="catalog-preview__pagination pagination pagination--small">
+                  <button type="button" class="pagination__arrow-left" disabled data-arrow-btn="back">
+                    <svg width="38px" height="38px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="none">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+                      <g id="SVGRepo_iconCarrier">
+                        <path
+                          d="M10.7672 7.5431C11.0672 7.25744 11.0788 6.78271 10.7931 6.48276C10.5074 6.18281 10.0327 6.17123 9.73276 6.4569L10.7672 7.5431ZM4.48276 11.4569C4.18281 11.7426 4.17123 12.2173 4.4569 12.5172C4.74256 12.8172 5.21729 12.8288 5.51724 12.5431L4.48276 11.4569ZM5.51724 11.4569C5.21729 11.1712 4.74256 11.1828 4.4569 11.4828C4.17123 11.7827 4.18281 12.2574 4.48276 12.5431L5.51724 11.4569ZM9.73276 17.5431C10.0327 17.8288 10.5074 17.8172 10.7931 17.5172C11.0788 17.2173 11.0672 16.7426 10.7672 16.4569L9.73276 17.5431ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM9.73276 6.4569L4.48276 11.4569L5.51724 12.5431L10.7672 7.5431L9.73276 6.4569ZM4.48276 12.5431L9.73276 17.5431L10.7672 16.4569L5.51724 11.4569L4.48276 12.5431ZM5 12.75H19V11.25H5V12.75Z"
+                          fill="#292929" />
+                      </g>
+                    </svg>
+                  </button>
+                  <button type="button" class="pagination__arrow-right" data-arrow-btn="forward">
+                    <svg width="38px" height="38px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+                      <g id="SVGRepo_iconCarrier">
+                        <path
+                          d="M13.2328 16.4569C12.9328 16.7426 12.9212 17.2173 13.2069 17.5172C13.4926 17.8172 13.9673 17.8288 14.2672 17.5431L13.2328 16.4569ZM19.5172 12.5431C19.8172 12.2574 19.8288 11.7827 19.5431 11.4828C19.2574 11.1828 18.7827 11.1712 18.4828 11.4569L19.5172 12.5431ZM18.4828 12.5431C18.7827 12.8288 19.2574 12.8172 19.5431 12.5172C19.8288 12.2173 19.8172 11.7426 19.5172 11.4569L18.4828 12.5431ZM14.2672 6.4569C13.9673 6.17123 13.4926 6.18281 13.2069 6.48276C12.9212 6.78271 12.9328 7.25744 13.2328 7.5431L14.2672 6.4569ZM19 12.75C19.4142 12.75 19.75 12.4142 19.75 12C19.75 11.5858 19.4142 11.25 19 11.25V12.75ZM5 11.25C4.58579 11.25 4.25 11.5858 4.25 12C4.25 12.4142 4.58579 12.75 5 12.75V11.25ZM14.2672 17.5431L19.5172 12.5431L18.4828 11.4569L13.2328 16.4569L14.2672 17.5431ZM19.5172 11.4569L14.2672 6.4569L13.2328 7.5431L18.4828 12.5431L19.5172 11.4569ZM19 11.25L5 11.25V12.75L19 12.75V11.25Z"
+                          fill="#292929" />
+                      </g>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="bestsellers">
+          <header class="section__header">
+            <h2 class="section__title title">Абсолютные бестселлеры</h2>
+          </header>
+
+          <div class="section__body">
+            <div class="section__bestsellers bestsellers">
+              <ol class="bestsellers__part-1" data-book-library="bestsellers-part-1"></ol>
+              <div class="bestsellers__content">
+                <div class="bestsellers__content-wrapper">
+                  <div class="bestsellers__book-cover">
+                    <img src="" class="bestsellers__book-cover-image" data-book-cover alt="" />
+                  </div>
+                  <button type="button" class="bestsellers__btn button" data-open-modal-btn="bestsellers" data-id="">
+                    Перейти к книге
+                  </button>
+                </div>
+              </div>
+              <ol class="bestsellers__part-2" data-book-library="bestsellers-part-2"></ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="books-by-authors">
+          <header class="section__header">
+            <h2 class="section__title title">Книги по авторам</h2>
+          </header>
+
+          <div class="section__body">
+            <div class="section__books-by-authors books-by-authors" data-book-library="books-by-authors"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <form class="section__form form" data-form>
+            <header class="form__header">
+              <h2 class="form__title">Подпишись на рассылку</h2>
+              <h3 class="form__subtitle">
+                Оставь свою электронную почту в поле ниже и мы пришлем тебе список книг, которые тебе стоит прочесть в этом году, а также в
+                комплекте идет небольшая скидка на весь каталог
+              </h3>
+            </header>
+            <div class="form__body">
+              <div class="form__input input">
+                <button type="button" class="input__icon">
+                  <svg fill="#ffffff" width="25px" height="25px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        d="M22,5V9L12,13,2,9V5A1,1,0,0,1,3,4H21A1,1,0,0,1,22,5ZM2,11.154V19a1,1,0,0,0,1,1H21a1,1,0,0,0,1-1V11.154l-10,4Z" />
+                    </g>
+                  </svg>
+                </button>
+                <input
+                  type="email"
+                  class="input__field"
+                  id="email"
+                  name="email"
+                  placeholder="Ваша электронная почта"
+                  pattern=".+@.+\.(ru|com)"
+                  data-format="example@mail.domen"
+                  required />
+              </div>
+              <button type="submit" class="form__button button" data-open-modal-btn>Отправить</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__info">
+        <a href="index.html" class="footer__logo logo">
+          <img src="assets/icons/logo-light.svg" alt="YOUR BOOK Logo" class="logo__image" width="210" height="97" loading="lazy" />
+        </a>
+        <div class="footer__contacts contacts">
+          <h2 class="contacts__title">Контакты</h2>
+          <div class="contacts__inner">
+            <div class="contacts__contact">
+              <svg width="20px" height="20px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g id="SVGRepo_bgCarrier" stroke-width="0" />
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M3 5.5C3 14.0604 9.93959 21 18.5 21C18.8862 21 19.2691 20.9859 19.6483 20.9581C20.0834 20.9262 20.3009 20.9103 20.499 20.7963C20.663 20.7019 20.8185 20.5345 20.9007 20.364C21 20.1582 21 19.9181 21 19.438V16.6207C21 16.2169 21 16.015 20.9335 15.842C20.8749 15.6891 20.7795 15.553 20.6559 15.4456C20.516 15.324 20.3262 15.255 19.9468 15.117L16.74 13.9509C16.2985 13.7904 16.0777 13.7101 15.8683 13.7237C15.6836 13.7357 15.5059 13.7988 15.3549 13.9058C15.1837 14.0271 15.0629 14.2285 14.8212 14.6314L14 16C11.3501 14.7999 9.2019 12.6489 8 10L9.36863 9.17882C9.77145 8.93713 9.97286 8.81628 10.0942 8.64506C10.2012 8.49408 10.2643 8.31637 10.2763 8.1317C10.2899 7.92227 10.2096 7.70153 10.0491 7.26005L8.88299 4.05321C8.745 3.67376 8.67601 3.48403 8.55442 3.3441C8.44701 3.22049 8.31089 3.12515 8.15802 3.06645C7.98496 3 7.78308 3 7.37932 3H4.56201C4.08188 3 3.84181 3 3.63598 3.09925C3.4655 3.18146 3.29814 3.33701 3.2037 3.50103C3.08968 3.69907 3.07375 3.91662 3.04189 4.35173C3.01413 4.73086 3 5.11378 3 5.5Z"
+                    stroke="#ffffff"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </g>
+              </svg>
+              <div class="contacts__text">
+                <a href="tel:+79999999999">+7 (999) 999 99-99</a>
+                <p>Главный отдел издательства</p>
+              </div>
+            </div>
+            <div class="contacts__contact">
+              <svg width="20px" height="20px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g id="SVGRepo_bgCarrier" stroke-width="0" />
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M3 5.5C3 14.0604 9.93959 21 18.5 21C18.8862 21 19.2691 20.9859 19.6483 20.9581C20.0834 20.9262 20.3009 20.9103 20.499 20.7963C20.663 20.7019 20.8185 20.5345 20.9007 20.364C21 20.1582 21 19.9181 21 19.438V16.6207C21 16.2169 21 16.015 20.9335 15.842C20.8749 15.6891 20.7795 15.553 20.6559 15.4456C20.516 15.324 20.3262 15.255 19.9468 15.117L16.74 13.9509C16.2985 13.7904 16.0777 13.7101 15.8683 13.7237C15.6836 13.7357 15.5059 13.7988 15.3549 13.9058C15.1837 14.0271 15.0629 14.2285 14.8212 14.6314L14 16C11.3501 14.7999 9.2019 12.6489 8 10L9.36863 9.17882C9.77145 8.93713 9.97286 8.81628 10.0942 8.64506C10.2012 8.49408 10.2643 8.31637 10.2763 8.1317C10.2899 7.92227 10.2096 7.70153 10.0491 7.26005L8.88299 4.05321C8.745 3.67376 8.67601 3.48403 8.55442 3.3441C8.44701 3.22049 8.31089 3.12515 8.15802 3.06645C7.98496 3 7.78308 3 7.37932 3H4.56201C4.08188 3 3.84181 3 3.63598 3.09925C3.4655 3.18146 3.29814 3.33701 3.2037 3.50103C3.08968 3.69907 3.07375 3.91662 3.04189 4.35173C3.01413 4.73086 3 5.11378 3 5.5Z"
+                    stroke="#ffffff"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </g>
+              </svg>
+              <div class="contacts__text">
+                <a href="tel:+78888888888">+7 (888) 888 88-88</a>
+                <p>Колл-центр для общих вопросов</p>
+              </div>
+            </div>
+            <div class="contacts__contact">
+              <svg fill="#ffffff" width="20px" height="20px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <g id="SVGRepo_bgCarrier" stroke-width="0" />
+
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+
+                <g id="SVGRepo_iconCarrier">
+                  <path d="M22,5V9L12,13,2,9V5A1,1,0,0,1,3,4H21A1,1,0,0,1,22,5ZM2,11.154V19a1,1,0,0,0,1,1H21a1,1,0,0,0,1-1V11.154l-10,4Z" />
+                </g>
+              </svg>
+              <div class="contacts__text">
+                <a href="mailto:yourbook@pubdom.com">yourbook@pubdom.com</a>
+                <p>Электронная почта для рекламы и предложений</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer__soc1als soc1als">
+          <h2 class="soc1als__title">Соц. сети</h2>
+          <div class="soc1als__inner">
+            <a href="!" class="soc1als__link">
+              <svg width="42" height="25" viewBox="0 0 42 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M41.0093 1.7171C40.5371 3.20163 39.9007 4.49383 39.1033 5.66712L39.1365 5.61466C38.3532 6.92026 37.4177 8.42869 36.3301 10.14C35.3975 11.491 34.9038 12.1904 34.849 12.2382C34.6077 12.5407 34.4399 12.9114 34.3822 13.3189L34.3804 13.3311C34.4276 13.7018 34.599 14.0253 34.849 14.2666L35.5485 15.0464C39.2904 18.8921 41.3951 21.543 41.8626 22.9989C41.9238 23.1598 41.9587 23.3452 41.9587 23.5393C41.9587 23.8785 41.8503 24.1915 41.6667 24.4485L41.6702 24.4433C41.3625 24.7598 40.9323 24.9556 40.4567 24.9556C40.4043 24.9556 40.3501 24.9538 40.2993 24.9486H40.3063H35.7058C35.7041 24.9486 35.7006 24.9486 35.6971 24.9486C35.1078 24.9486 34.5658 24.7423 34.1409 24.3996L34.1461 24.403C33.5271 23.8942 32.9763 23.3434 32.4832 22.7454L32.4675 22.7244C31.662 21.814 30.9474 21.0475 30.3237 20.425C28.2464 18.4503 26.7135 17.463 25.725 17.463C25.6883 17.4595 25.6463 17.4577 25.6026 17.4577C25.3141 17.4577 25.0448 17.5469 24.8227 17.699L24.828 17.6955C24.6461 17.9228 24.536 18.2166 24.536 18.5331C24.536 18.596 24.5395 18.6555 24.5482 18.7167V18.7097C24.501 19.2588 24.473 19.897 24.473 20.5422C24.473 20.7503 24.4765 20.9566 24.4818 21.1629V21.1332V23.1598C24.4992 23.242 24.5097 23.3364 24.5097 23.4326C24.5097 23.8557 24.3174 24.2334 24.0166 24.4835L24.0149 24.4852C23.3382 24.7947 22.5478 24.9766 21.7138 24.9766C21.5354 24.9766 21.3606 24.9678 21.1874 24.9521L21.2102 24.9538C18.4579 24.9014 15.905 24.0953 13.735 22.7367L13.7962 22.7716C11.1541 21.1664 8.96493 19.0769 7.29679 16.6079L7.24958 16.5345C5.66537 14.4327 4.18783 12.0581 2.92886 9.55419L2.80646 9.28491C2.07031 7.88256 1.30793 6.15846 0.650469 4.38541L0.545555 4.06193C0.278023 3.26458 0.0839315 2.33784 0.00349714 1.37787L0 1.33416C0 0.450548 0.519909 0.00874305 1.55973 0.00874305H6.15847C6.20044 0.00524591 6.2494 0.00349689 6.30011 0.00349689C6.73375 0.00349689 7.13417 0.152126 7.45067 0.402171L7.44717 0.398674C7.79688 0.781611 8.05567 1.25198 8.18332 1.77655L8.18856 1.79753C9.03487 4.18783 9.93189 6.19518 10.9635 8.11861L10.8464 7.87906C11.6892 9.57517 12.6212 11.0352 13.6843 12.3834L13.6441 12.3292C14.5767 13.4739 15.3041 14.0463 15.8263 14.0463C15.8421 14.048 15.8613 14.048 15.8823 14.048C16.1411 14.048 16.3666 13.9081 16.489 13.6983L16.4908 13.6948C16.6202 13.3626 16.6954 12.9761 16.6954 12.574C16.6954 12.4883 16.6919 12.4026 16.6849 12.3187V12.3292V5.54646C16.6482 4.74737 16.4523 4.00073 16.1253 3.33103L16.1393 3.36425C15.9225 2.90263 15.662 2.50395 15.3525 2.14899L15.3577 2.15599C15.0709 1.86922 14.8751 1.49328 14.8139 1.07362L14.8122 1.06313C14.8122 0.765873 14.9485 0.498342 15.1619 0.323485L15.1636 0.321737C15.3752 0.127646 15.6585 0.0104915 15.968 0.0104915H15.9819H23.2315C23.27 0.00524578 23.3137 0.00349689 23.3592 0.00349689C23.7001 0.00349689 24.0061 0.157372 24.209 0.398674L24.2107 0.400423C24.3908 0.729154 24.4975 1.12258 24.4975 1.53874C24.4975 1.60519 24.494 1.66988 24.4888 1.73458V1.72584V10.7712C24.4853 10.8132 24.4835 10.8621 24.4835 10.9111C24.4835 11.2328 24.5727 11.5353 24.7266 11.7924L24.7231 11.7854C24.8507 11.9742 25.064 12.0966 25.3053 12.0966C25.6131 12.0756 25.8946 11.9742 26.1307 11.8133L26.1254 11.8168C26.601 11.4899 27.0102 11.1174 27.3652 10.696L27.3721 10.6873C28.4335 9.48774 29.4127 8.16233 30.266 6.75298L30.3342 6.63058C30.9357 5.63389 31.5862 4.4064 32.1755 3.14568L32.2839 2.88864L33.0638 1.32891C33.3348 0.549051 34.0622 0 34.9172 0C34.9505 0 34.9837 -1.26818e-07 35.0169 0.00174844H35.0117H39.6122C40.8548 0.00174844 41.3211 0.573531 41.011 1.7171H41.0093Z"
+                  fill="white" />
+              </svg>
+            </a>
+            <a href="!" class="soc1als__link">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M17 0C13.6378 0 10.3509 0.997028 7.55531 2.86501C4.75968 4.73299 2.58075 7.38802 1.29406 10.4944C0.00737274 13.6006 -0.329292 17.0189 0.326653 20.3165C0.982598 23.6143 2.6017 26.6432 4.97919 29.0209C7.35668 31.3983 10.3858 33.0174 13.6835 33.6734C16.9811 34.3293 20.3994 33.9925 23.5057 32.7058C26.612 31.4192 29.267 29.2404 31.1351 26.4447C33.0029 23.6491 34 20.3624 34 17C34 12.4913 32.2088 8.1673 29.0209 4.97919C25.8328 1.79105 21.5086 0 17 0ZM25.3512 11.645L22.5675 24.7987C22.355 25.7337 21.8025 25.9462 21.0162 25.5212L16.7663 22.3762L14.6412 24.3525C14.5412 24.4832 14.4126 24.5894 14.2653 24.6632C14.1181 24.7367 13.9559 24.7758 13.7912 24.7775L14.0887 20.5275L21.9512 13.4087C22.3125 13.1112 21.9512 12.9412 21.4412 13.2387L11.7937 19.295L7.54375 17.9775C6.63 17.7012 6.60875 17.0637 7.735 16.6387L24.1187 10.2637C24.9262 10.03 25.6062 10.4975 25.3512 11.645Z"
+                  fill="white" />
+              </svg>
+            </a>
+            <a href="!" class="soc1als__link">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M16.9998 26.272C22.121 26.272 26.2725 22.1205 26.2725 16.9993C26.2725 11.8781 22.121 7.72656 16.9998 7.72656C11.8786 7.72656 7.72705 11.8781 7.72705 16.9993C7.72705 22.1205 11.8786 26.272 16.9998 26.272ZM16.9998 23.1811C20.4138 23.1811 23.1816 20.4134 23.1816 16.9993C23.1816 13.5852 20.4138 10.8175 16.9998 10.8175C13.5857 10.8175 10.818 13.5852 10.818 16.9993C10.818 20.4134 13.5857 23.1811 16.9998 23.1811Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="white" />
+                <path
+                  d="M26.2725 6.18262C25.419 6.18262 24.7271 6.87455 24.7271 7.72807C24.7271 8.5816 25.419 9.27353 26.2725 9.27353C27.1261 9.27353 27.818 8.5816 27.818 7.72807C27.818 6.87455 27.1261 6.18262 26.2725 6.18262Z"
+                  fill="white" />
+                <path
+                  d="M1.01066 5.063C0 7.04654 0 9.64315 0 14.8364V19.1636C0 24.3568 0 26.9535 1.01066 28.9369C1.89967 30.6817 3.31821 32.1003 5.063 32.9892C7.04654 34 9.64315 34 14.8364 34H19.1636C24.3568 34 26.9535 34 28.9369 32.9892C30.6817 32.1003 32.1003 30.6817 32.9892 28.9369C34 26.9535 34 24.3568 34 19.1636V14.8364C34 9.64315 34 7.04654 32.9892 5.063C32.1003 3.31821 30.6817 1.89967 28.9369 1.01066C26.9535 0 24.3568 0 19.1636 0H14.8364C9.64315 0 7.04654 0 5.063 1.01066C3.31821 1.89967 1.89967 3.31821 1.01066 5.063ZM19.1636 3.09091H14.8364C12.1887 3.09091 10.3889 3.09332 8.99775 3.20697C7.64264 3.31769 6.94966 3.51836 6.46624 3.76468C5.30305 4.35736 4.35736 5.30305 3.76468 6.46624C3.51836 6.94966 3.31769 7.64264 3.20697 8.99775C3.09332 10.3889 3.09091 12.1887 3.09091 14.8364V19.1636C3.09091 21.8113 3.09332 23.611 3.20697 25.0022C3.31769 26.3574 3.51836 27.0504 3.76468 27.5338C4.35736 28.6969 5.30305 29.6426 6.46624 30.2352C6.94966 30.4816 7.64264 30.6823 8.99775 30.793C10.3889 30.9066 12.1887 30.9091 14.8364 30.9091H19.1636C21.8113 30.9091 23.611 30.9066 25.0022 30.793C26.3574 30.6823 27.0504 30.4816 27.5338 30.2352C28.6969 29.6426 29.6426 28.6969 30.2352 27.5338C30.4816 27.0504 30.6823 26.3574 30.793 25.0022C30.9066 23.611 30.9091 21.8113 30.9091 19.1636V14.8364C30.9091 12.1887 30.9066 10.3889 30.793 8.99775C30.6823 7.64264 30.4816 6.94966 30.2352 6.46624C29.6426 5.30305 28.6969 4.35736 27.5338 3.76468C27.0504 3.51836 26.3574 3.31769 25.0022 3.20697C23.611 3.09332 21.8113 3.09091 19.1636 3.09091Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="white" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__navigation">
+        <h2 class="footer__menu-title">Навигация</h2>
+        <nav class="footer__menu nav-menu nav-menu--footer">
+          <ul class="nav-menu__list">
+            <li class="nav-menu__item">
+              <a href="" class="nav-menu__link">Главная</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#about-us" class="nav-menu__link">О нас</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#newish" class="nav-menu__link">Новинки</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#catalog" class="nav-menu__link">Каталог</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#bestsellers" class="nav-menu__link">Бестселлеры</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#books-by-authors" class="nav-menu__link">Книги по авторам</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__documentation">
+        <h2 class="footer__menu-title">Документация</h2>
+        <nav class="footer__menu nav-menu nav-menu--footer">
+          <ul class="nav-menu__list">
+            <li class="nav-menu__item">
+              <a href="!" class="nav-menu__link">Сертификация</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="!" class="nav-menu__link">Политика обработки cookie-файлов</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="!" class="nav-menu__link">Политика конфиденциальности</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="!" class="nav-menu__link">Credits</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <dialog id="modalWindow" class="modal-window" closedby="any" aria-labelledby="dialogTitle">
+      <div class="modal-window__inner">
+        <header class="modal-window__header">
+          <h2 id="dialogTitle" class="modal-window__title" data-title></h2>
+          <form method="dialog" class="modal-window__close-btn">
+            <button class="button modal-window__btn">
+              <span>&times;</span>
+            </button>
+          </form>
+        </header>
+        <div class="modal-window__body modal-content" data-content></div>
+        <footer class="modal-window__footer">
+          <p>
+            Данная информация не несет в себе истинного характера; все материалы, представленные здесь и на этой странице, используются в
+            качестве демонстрационного и ознакомительного характера в рамках учебной практики. <br />
+            Все данные рекомендуется проверять на сайтах реальных издательств.
+          </p>
+        </footer>
+      </div>
+    </dialog>
+
+    <script src="assets/scripts/main.js"></script>
+  </body>
+</html>
